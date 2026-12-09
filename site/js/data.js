@@ -23,7 +23,7 @@ window.GAME_DATA = {
     { title: "Sorcier du Shell",          power: "Écrit un script bash de 200 lignes qui marche du premier coup." }
   ],
 
-  // manies (dos de la carte)
+  // manies (dos de la carte),,
   quirks: [
     "Nomme ses serveurs d'après des planètes.",
     "Tape ls après chaque cd, par réflexe.",
