@@ -1,5 +1,5 @@
 // Génération des cartes. Même nom = même carte : le nom est haché
-// puis sert de graine à un générateur pseudo-aléatoire.
+// puis sert de graine à un générateur pseudo-aléatoire.,
 
 (function () {
   "use strict";
